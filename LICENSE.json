@@ -1,7 +1,7 @@
 {
   "id": "AS45-5313E4AC6FD854EAFDF7",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Планировщик работы со сделками",
   "agent": "avto-deal-prioritizer",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "71ab48624fc82a67644e03f45e44face687844672ad9ffef0b76b5c19015f6ce"
+  "licensee": "public",
+  "terms_sha256": "466090d827b8cdc060221c8b1596c2d43c51beba632d79666a8058114016ef96",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
